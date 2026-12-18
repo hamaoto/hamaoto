@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @hamaoto
-- 👀 I’m interested in Javascript
+- 👀 I’m interested in TypeScript
 - 🌱 I’m currently learning Unity,React
 - 📫 How to reach me flag24(Discord)
 
